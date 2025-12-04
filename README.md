@@ -47,5 +47,13 @@ azure/
 - Use `terraform apply` to provision and update access control settings in Azure.
 - Customize role policies and assignments as required for your organization.
 
+## GitHub Actions Workflows
+
+This repository includes automated workflows for managing and validating Terraform changes:
+
+- **Update Access control**: Runs automatically on every push to the `main` branch. This workflow applies the Terraform configuration from the `azure/` directory to your Azure environment, ensuring that access control changes are deployed consistently.
+
+- **Validate Terraform**: Runs whenever a pull request is created or updated targeting the `main` branch. This workflow validates the Terraform scripts, runs a plan, and posts the plan output as a comment on the pull request. This helps reviewers understand the impact of proposed changes before merging.
+
 ## Contact
 For questions or support, please contact the repository maintainer.
